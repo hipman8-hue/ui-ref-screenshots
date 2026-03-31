@@ -1,0 +1,644 @@
+[
+  {
+    "category": "네비게이션",
+    "name": "Pure CSS Hamburger Menu",
+    "url": "https://codepen.io/mutedblues/pen/MmPNPG",
+    "file": "네비게이션-01.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Pure CSS Fullscreen Navigation",
+    "url": "https://codepen.io/brenden/pen/VLjKMQ",
+    "file": "네비게이션-02.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Pure CSS Sidebar Navigation",
+    "url": "https://codepen.io/giuseppebianchi/pen/bdwyJE",
+    "file": "네비게이션-03.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Flowbite Navbar - Default",
+    "url": "https://flowbite.com/docs/components/navbar/",
+    "file": "네비게이션-04.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Flowbite Breadcrumb - Default",
+    "url": "https://flowbite.com/docs/components/breadcrumb/",
+    "file": "네비게이션-05.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Preline Navbar - Default",
+    "url": "https://preline.co/docs/navbar.html",
+    "file": "네비게이션-06.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Preline Breadcrumb - Default",
+    "url": "https://preline.co/docs/breadcrumb.html",
+    "file": "네비게이션-07.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "HyperUI Header - Light",
+    "url": "https://www.hyperui.dev/examples/marketing/headers/1.html",
+    "file": "네비게이션-08.png"
+  },
+  {
+    "category": "네비게이션",
+    "name": "Creative Tim Bottom Navigation",
+    "url": "https://www.creative-tim.com/twcomponents/component/responsive-bottom-navigation",
+    "file": "네비게이션-09.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Get Started 버튼 (아이콘 + 호버 확장)",
+    "url": "https://uiverse.io/adamgiebl/new-bird-34",
+    "file": "버튼-01.png"
+  },
+  {
+    "category": "버튼",
+    "name": "물결 채움 버튼 (Get in touch)",
+    "url": "https://uiverse.io/cssbuttons-io/calm-tiger-42",
+    "file": "버튼-02.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Pill 호버 버튼 (Float + Shadow)",
+    "url": "https://uiverse.io/cssbuttons-io/friendly-dragon-76",
+    "file": "버튼-03.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Back to Top 버튼 (확장형)",
+    "url": "https://uiverse.io/vinodjangid07/afraid-falcon-17",
+    "file": "버튼-04.png"
+  },
+  {
+    "category": "버튼",
+    "name": "다운로드 프로그래스 버튼",
+    "url": "https://uiverse.io/JkHuger/brown-lion-61",
+    "file": "버튼-05.png"
+  },
+  {
+    "category": "버튼",
+    "name": "3D Push Button",
+    "url": "https://cssbuttons.app/buttons/47",
+    "file": "버튼-06.png"
+  },
+  {
+    "category": "버튼",
+    "name": "3D Shake Button",
+    "url": "https://cssbuttons.app/buttons/54",
+    "file": "버튼-07.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Gradient Slide Button - Green/Blue",
+    "url": "https://cssbuttons.app/buttons/18",
+    "file": "버튼-08.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Rainbow Glow Border Button",
+    "url": "https://cssbuttons.app/buttons/5",
+    "file": "버튼-09.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Gradient Border Reveal Button",
+    "url": "https://cssbuttons.app/buttons/31",
+    "file": "버튼-10.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Gradient Diagonal Button",
+    "url": "https://cssbuttons.app/buttons/30",
+    "file": "버튼-11.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Flowbite Buttons - Default (Multi-color)",
+    "url": "https://flowbite.com/docs/components/buttons/",
+    "file": "버튼-12.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Flowbite Gradient Buttons",
+    "url": "https://flowbite.com/docs/components/buttons/",
+    "file": "버튼-13.png"
+  },
+  {
+    "category": "버튼",
+    "name": "Preline Buttons - Default",
+    "url": "https://preline.co/docs/buttons.html",
+    "file": "버튼-14.png"
+  },
+  {
+    "category": "카드",
+    "name": "3D Flip Card",
+    "url": "https://codepen.io/edeesims/pen/wvpYWW",
+    "file": "카드-01.png"
+  },
+  {
+    "category": "카드",
+    "name": "Hover Reveal Card",
+    "url": "https://codepen.io/Jhonierpc/pen/MWgBJpy",
+    "file": "카드-02.png"
+  },
+  {
+    "category": "카드",
+    "name": "Lift Shadow Card",
+    "url": "https://codepen.io/bcross/pen/LYpdGZr",
+    "file": "카드-03.png"
+  },
+  {
+    "category": "카드",
+    "name": "삭제 확인 카드 (Delete Confirm Dialog)",
+    "url": "https://uiverse.io/vinodjangid07/brave-elephant-94",
+    "file": "카드-04.png"
+  },
+  {
+    "category": "카드",
+    "name": "Tinder-style Swipe Cards",
+    "url": "https://codepen.io/rudtjd2548/pen/qBodXzO",
+    "file": "카드-05.png"
+  },
+  {
+    "category": "카드",
+    "name": "Stack Card with Peek",
+    "url": "https://codepen.io/10Dimensional/pen/GrZpQJ",
+    "file": "카드-06.png"
+  },
+  {
+    "category": "카드",
+    "name": "Flowbite Card - Default",
+    "url": "https://flowbite.com/docs/components/card/",
+    "file": "카드-07.png"
+  },
+  {
+    "category": "카드",
+    "name": "Flowbite Card - With CTA Button",
+    "url": "https://flowbite.com/docs/components/card/",
+    "file": "카드-08.png"
+  },
+  {
+    "category": "카드",
+    "name": "Preline Card - With Image",
+    "url": "https://preline.co/docs/card.html",
+    "file": "카드-09.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Radio Button Accordion (단일 열림)",
+    "url": "https://codepen.io/raubaca/pen/PZzpVe",
+    "file": "접힘-펼침-01.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Checkbox Multi-Open Accordion",
+    "url": "https://codepen.io/dandiws/pen/qqyeed",
+    "file": "접힘-펼침-02.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Horizontal Image Accordion",
+    "url": "https://codepen.io/dariodev/pen/dpJmyQ",
+    "file": "접힘-펼침-03.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Flowbite Accordion - Default",
+    "url": "https://flowbite.com/docs/components/accordion/",
+    "file": "접힘-펼침-04.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Flowbite Tabs - Default",
+    "url": "https://flowbite.com/docs/components/tabs/",
+    "file": "접힘-펼침-05.png"
+  },
+  {
+    "category": "접힘·펼침",
+    "name": "Flowbite Tabs - Underline",
+    "url": "https://flowbite.com/docs/components/tabs/",
+    "file": "접힘-펼침-06.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "사이버펑크 체크박스",
+    "url": "https://uiverse.io/adamgiebl/curly-lizard-40",
+    "file": "폼-입력-01.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "핀/북마크 체크박스",
+    "url": "https://uiverse.io/vinodjangid07/sour-rabbit-84",
+    "file": "폼-입력-02.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "스퀴시 체크박스 (젤리 애니메이션)",
+    "url": "https://uiverse.io/cssbuttons-io/short-shrimp-54",
+    "file": "폼-입력-03.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "하트 좋아요 체크박스",
+    "url": "https://uiverse.io/JkHuger/horrible-lion-90",
+    "file": "폼-입력-04.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "다크/라이트 모드 체크박스 (달+해)",
+    "url": "https://uiverse.io/Praashoo7/cuddly-bat-26",
+    "file": "폼-입력-05.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "원형 축소 스위치",
+    "url": "https://uiverse.io/Praashoo7/cuddly-moose-15",
+    "file": "폼-입력-06.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "3D 스키유어모픽 스위치",
+    "url": "https://uiverse.io/Yaya12085/bright-dolphin-91",
+    "file": "폼-입력-07.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "볼륨 토글 (음소거 스위치)",
+    "url": "https://uiverse.io/vinodjangid07/average-jellyfish-29",
+    "file": "폼-입력-08.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "그라디언트 언더라인 인풋",
+    "url": "https://uiverse.io/adamgiebl/hot-cat-14",
+    "file": "폼-입력-09.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "애니메이션 언더라인 인풋",
+    "url": "https://uiverse.io/satyamchaudharydev/fast-dodo-69",
+    "file": "폼-입력-10.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "다크 라운드 인풋",
+    "url": "https://uiverse.io/vinodjangid07/cuddly-deer-66",
+    "file": "폼-입력-11.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "3D 그림자 인풋",
+    "url": "https://uiverse.io/adamgiebl/ordinary-impala-4",
+    "file": "폼-입력-12.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "3D 스큐어모픽 라디오 (네온)",
+    "url": "https://uiverse.io/adamgiebl/hard-vampirebat-36",
+    "file": "폼-입력-13.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "퀴즈 라디오 (정답/오답)",
+    "url": "https://uiverse.io/Yaya12085/empty-badger-73",
+    "file": "폼-입력-14.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "클래식 라디오 (성별 선택)",
+    "url": "https://uiverse.io/JkHuger/dull-lizard-58",
+    "file": "폼-입력-15.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "파일 업로드 폼 (드래그 앤 드롭)",
+    "url": "https://uiverse.io/vinodjangid07/dull-dragonfly-5",
+    "file": "폼-입력-16.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "로그인 폼 (스티치드 뉴모피즘)",
+    "url": "https://uiverse.io/Praashoo7/bitter-pig-24",
+    "file": "폼-입력-17.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "Glassmorphism 로그인 폼",
+    "url": "https://codepen.io/colorlib/pen/rxddKy",
+    "file": "폼-입력-18.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "이메일 인풋 + 화살표 제출 버튼 (Tailwind)",
+    "url": "https://uiverse.io/Yaya12085/brown-wolverine-18",
+    "file": "폼-입력-19.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "Flowbite Input Field (폼 레이아웃)",
+    "url": "https://flowbite.com/docs/forms/input-field/",
+    "file": "폼-입력-20.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "Creative Tim Form Grid",
+    "url": "https://www.creative-tim.com/twcomponents/component/form-grid",
+    "file": "폼-입력-21.png"
+  },
+  {
+    "category": "폼 입력",
+    "name": "File Drop Zone (바닐라 JS)",
+    "url": "https://codepen.io/zahedkamal87/pen/PobNNwE",
+    "file": "폼-입력-22.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "CSS Classic Loader",
+    "url": "https://css-loaders.com/classic/",
+    "file": "피드백-상태-01.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "CSS Dots Loader",
+    "url": "https://css-loaders.com/dots/",
+    "file": "피드백-상태-02.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "CSS Spinner Loader",
+    "url": "https://css-loaders.com/spinner/",
+    "file": "피드백-상태-03.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "CSS Progress Loader",
+    "url": "https://css-loaders.com/progress/",
+    "file": "피드백-상태-04.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "Striped Animated Progress Bar (CodePen)",
+    "url": "https://codepen.io/",
+    "file": "피드백-상태-05.png"
+  },
+  {
+    "category": "피드백·상태",
+    "name": "Beating Heart CSS (로딩/장식용)",
+    "url": "https://codepen.io/PGCARTER/pen/JjYYWrE",
+    "file": "피드백-상태-06.png"
+  },
+  {
+    "category": "오버레이",
+    "name": "Creative Tim - Modal (Tailwind + JS)",
+    "url": "https://www.creative-tim.com/twcomponents/component/modal",
+    "file": "오버레이-01.png"
+  },
+  {
+    "category": "오버레이",
+    "name": "Creative Tim - Minimal Modal (Tailwind)",
+    "url": "https://www.creative-tim.com/twcomponents/component/a-minimal-simple-modal-that-still-looks-good",
+    "file": "오버레이-02.png"
+  },
+  {
+    "category": "데이터 디스플레이",
+    "name": "HyperUI - Table (Light)",
+    "url": "https://www.hyperui.dev/examples/application/tables/1.html",
+    "file": "데이터-디스플레이-01.png"
+  },
+  {
+    "category": "데이터 디스플레이",
+    "name": "HyperUI - Table (Dark Mode)",
+    "url": "https://www.hyperui.dev/examples/application/tables/1-dark.html",
+    "file": "데이터-디스플레이-02.png"
+  },
+  {
+    "category": "데이터 디스플레이",
+    "name": "HyperUI - Table (Bordered)",
+    "url": "https://www.hyperui.dev/examples/application/tables/2.html",
+    "file": "데이터-디스플레이-03.png"
+  },
+  {
+    "category": "데이터 디스플레이",
+    "name": "Creative Tim - Table",
+    "url": "https://www.creative-tim.com/twcomponents/component/table",
+    "file": "데이터-디스플레이-04.png"
+  },
+  {
+    "category": "데이터 디스플레이",
+    "name": "Creative Tim - User Table (Editable)",
+    "url": "https://www.creative-tim.com/twcomponents/component/user-table",
+    "file": "데이터-디스플레이-05.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Headers 1",
+    "url": "https://www.hyperui.dev/examples/marketing/headers/1.html",
+    "file": "레이아웃-01.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Headers 2",
+    "url": "https://www.hyperui.dev/examples/marketing/headers/1-dark.html",
+    "file": "레이아웃-02.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Headers 3",
+    "url": "https://www.hyperui.dev/examples/marketing/headers/2.html",
+    "file": "레이아웃-03.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Ctas 1",
+    "url": "https://www.hyperui.dev/examples/marketing/ctas/1.html",
+    "file": "레이아웃-04.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Ctas 2",
+    "url": "https://www.hyperui.dev/examples/marketing/ctas/1-dark.html",
+    "file": "레이아웃-05.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Ctas 3",
+    "url": "https://www.hyperui.dev/examples/marketing/ctas/2.html",
+    "file": "레이아웃-06.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Footers 1",
+    "url": "https://www.hyperui.dev/examples/marketing/footers/1.html",
+    "file": "레이아웃-07.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Pricing 1",
+    "url": "https://www.hyperui.dev/examples/marketing/pricing/1.html",
+    "file": "레이아웃-08.png"
+  },
+  {
+    "category": "레이아웃",
+    "name": "Pricing 2",
+    "url": "https://www.hyperui.dev/examples/marketing/pricing/2.html",
+    "file": "레이아웃-09.png"
+  },
+  {
+    "category": "미디어",
+    "name": "CSS-only Card Carousel",
+    "url": "https://codepen.io/gfrassetti/pen/xxBOwBz",
+    "file": "미디어-01.png"
+  },
+  {
+    "category": "미디어",
+    "name": "Horizontal Image Accordion",
+    "url": "https://codepen.io/dariodev/pen/dpJmyQ",
+    "file": "미디어-02.png"
+  },
+  {
+    "category": "인증",
+    "name": "Glassmorphism Login",
+    "url": "https://codepen.io/colorlib/pen/rxddKy",
+    "file": "인증-01.png"
+  },
+  {
+    "category": "인증",
+    "name": "Material Design Login",
+    "url": "https://codepen.io/Andrik_33/pen/xWxmav",
+    "file": "인증-02.png"
+  },
+  {
+    "category": "인증",
+    "name": "Social Login Form",
+    "url": "https://codepen.io/djam02/pen/qBPpzrp",
+    "file": "인증-03.png"
+  },
+  {
+    "category": "인증",
+    "name": "Simple login form",
+    "url": "https://www.creative-tim.com/twcomponents/component/simple-login-form",
+    "file": "인증-04.png"
+  },
+  {
+    "category": "인증",
+    "name": "Cool Text Inputs and Login",
+    "url": "https://www.creative-tim.com/twcomponents/component/cool-text-inputs-and-login",
+    "file": "인증-05.png"
+  },
+  {
+    "category": "인증",
+    "name": "Native and social login form",
+    "url": "https://www.creative-tim.com/twcomponents/component/native-and-social-login-form",
+    "file": "인증-06.png"
+  },
+  {
+    "category": "이커머스",
+    "name": "3-Tier Pricing Cards",
+    "url": "https://codepen.io/ig_design/pen/VwedgWj",
+    "file": "이커머스-01.png"
+  },
+  {
+    "category": "이커머스",
+    "name": "Toggle Monthly/Yearly Pricing",
+    "url": "https://codepen.io/CodeOpacity/pen/rNQVwXP",
+    "file": "이커머스-02.png"
+  },
+  {
+    "category": "이커머스",
+    "name": "Minimal Price Tag",
+    "url": "https://codepen.io/Raisaugat/pen/vpRLad",
+    "file": "이커머스-03.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Kanban Board Drag & Drop",
+    "url": "https://codepen.io/bradtraversy/pen/odmVgN",
+    "file": "마이크로인터랙션-01.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Sortable List",
+    "url": "https://codepen.io/joshuacerbito/pen/MWbZEPx",
+    "file": "마이크로인터랙션-02.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "File Drop Zone",
+    "url": "https://codepen.io/zahedkamal87/pen/PobNNwE",
+    "file": "마이크로인터랙션-03.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Tinder-style Swipe Cards",
+    "url": "https://codepen.io/rudtjd2548/pen/qBodXzO",
+    "file": "마이크로인터랙션-04.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Stack Card with Peek",
+    "url": "https://codepen.io/10Dimensional/pen/GrZpQJ",
+    "file": "마이크로인터랙션-05.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Twitter Heart Animation",
+    "url": "https://codepen.io/mindstorm/pen/aZZvKq",
+    "file": "마이크로인터랙션-06.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Beating Heart CSS",
+    "url": "https://codepen.io/PGCARTER/pen/JjYYWrE",
+    "file": "마이크로인터랙션-07.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Double-tap Like with Particles",
+    "url": "https://codepen.io/Himateja/pen/GgXOZp",
+    "file": "마이크로인터랙션-08.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "3D Flip Card",
+    "url": "https://codepen.io/edeesims/pen/wvpYWW",
+    "file": "마이크로인터랙션-09.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Hover Reveal Card",
+    "url": "https://codepen.io/Jhonierpc/pen/MWgBJpy",
+    "file": "마이크로인터랙션-10.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Lift Shadow Card",
+    "url": "https://codepen.io/bcross/pen/LYpdGZr",
+    "file": "마이크로인터랙션-11.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "XP Level Progress Bar",
+    "url": "https://codepen.io/AmrSubZero/pen/Byybom",
+    "file": "마이크로인터랙션-12.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Achievement Badges Progress",
+    "url": "https://codepen.io/pmk/pen/emBErK",
+    "file": "마이크로인터랙션-13.png"
+  },
+  {
+    "category": "마이크로인터랙션",
+    "name": "Quest Completion Card",
+    "url": "https://codepen.io/speeedsam/pen/VeOGEq",
+    "file": "마이크로인터랙션-14.png"
+  }
+]
